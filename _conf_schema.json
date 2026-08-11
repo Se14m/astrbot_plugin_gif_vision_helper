@@ -1,0 +1,19 @@
+{
+  "max_side": {"type": "int", "description": "Maximum frame side (pixels)", "default": 768, "slider": {"min": 256, "max": 2048, "step": 64}},
+  "jpeg_quality": {"type": "int", "description": "JPEG quality", "default": 90, "slider": {"min": 50, "max": 100, "step": 5}},
+  "min_frames": {"type": "int", "description": "Minimum sampled frames", "default": 3, "slider": {"min": 1, "max": 10, "step": 1}},
+  "max_frames": {"type": "int", "description": "Maximum sampled frames", "default": 6, "slider": {"min": 2, "max": 20, "step": 1}},
+  "saturation_frames": {"type": "int", "description": "Frame count at maximum sampling", "default": 24, "slider": {"min": 4, "max": 60, "step": 2}},
+  "use_all_frames": {"type": "bool", "description": "Use all GIF frames", "default": false},
+  "all_frames_max": {"type": "int", "description": "Maximum frames in all-frame mode", "default": 60, "slider": {"min": 10, "max": 200, "step": 5}},
+  "inject_prompt": {"type": "bool", "description": "Inject GIF frame guidance", "default": true},
+  "caption_after_split": {"type": "bool", "description": "Generate a combined caption after splitting", "default": true},
+  "caption_provider_id": {"type": "string", "description": "Caption provider ID; blank follows the global setting", "default": "", "options": [""], "labels": ["Follow global setting (auto)"]},
+  "caption_custom_url": {"type": "string", "description": "Custom OpenAI-compatible caption API URL", "default": ""},
+  "caption_custom_api_key": {"type": "string", "description": "Custom caption API key", "default": ""},
+  "caption_custom_model": {"type": "string", "description": "Custom caption model name", "default": ""},
+  "caption_timeout": {"type": "int", "description": "Caption request timeout (seconds)", "default": 30, "slider": {"min": 10, "max": 120, "step": 5}},
+  "caption_prompt": {"type": "string", "description": "Optional combined-caption prompt", "default": ""},
+  "caption_clear_images": {"type": "bool", "description": "Clear frame images after captioning", "default": true},
+  "cleanup_ttl_hours": {"type": "int", "description": "Temporary frame retention (hours)", "default": 24, "slider": {"min": 1, "max": 168, "step": 1}}
+}
